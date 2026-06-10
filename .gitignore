@@ -1,0 +1,4 @@
+llmchat
+*.db
+.DS_Store
+.claude/
