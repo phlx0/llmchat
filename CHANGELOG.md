@@ -23,3 +23,12 @@ llmchat uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Dynamic model picker that fetches available models from Ollama (`Ctrl+P`)
 - Model preference persisted to `~/.config/llmchat/config.json`
 - `--version` flag
+
+### Fixed
+
+- Markdown headings rendered raw `# ## ###` instead of styled output; custom Glamour style now strips hash prefixes and uses color hierarchy
+- Text wrapping counted bytes instead of display width, breaking CJK characters and emoji; switched to `go-runewidth`
+
+### Changed
+
+- CI upgraded to golangci-lint v2 with `golangci-lint-action@v7`
